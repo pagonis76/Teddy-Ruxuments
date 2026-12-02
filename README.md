@@ -157,6 +157,10 @@ there is a [video](https://ia800907.us.archive.org/31/items/teddy-ruxpin-instruc
 
 <img src="screenshots/Screenshot 2026-06-25 124925.png" width="200">
 
+however, more archives were recently found!:
+[link 1](https://web.archive.org/web/20171206235008/http://wickedcooltoys.com/product/teddy-ruxpin) [link 2](https://web.archive.org/web/20171206235008/http://wickedcooltoys.com/product/teddy-ruxpin) [link 3](https://web.archive.org/web/20180207111540/https://play.google.com/store/apps/details?id=air.com.animangaplus.TeddyRuxpin) [link 4](https://web.archive.org/web/20180721160303/https://www.wickedcooltoys.com/products/teddy-ruxpin/)
+
+
 i'm also going to try and recreate what story13.bin was supposed to be, i'll add it here if i can, i haven't made it yet though. i'll start it soon enough. i'm going to use that as a placeholder until i find the real story.bin file
 
 i may also try and make the last five stories that were never released (they are unknown, story16-story20 are only slots for stories to go)
